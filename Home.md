@@ -1,3 +1,5 @@
+**Attention: This project is discontinued and has not recceived new commits or accepted pull requests since Aug 30, 2019. For alternatives see [µCNC](https://github.com/Paciente8159/uCNC), [grblHAL](https://github.com/grblHAL), or [FluidNC](https://github.com/bdring/FluidNC).**
+
 ***
 _Welcome to the Grbl wiki! Please feel free to modify these pages to help keep Grbl up-to-date !_
 
