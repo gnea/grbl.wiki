@@ -60,8 +60,6 @@ In the meanwhile here is a list of latest community ports, if you know of anothe
 - [PSOC5](https://github.com/bdring/PSoC_Grbl)
 - [ARM LPC1769](https://github.com/gnea/grbl-LPC); [ARM Discussion GIT](https://github.com/gnea/grbl/issues/67)
 
-any expactation  for the ESP32  (Espressif) ??
-
 **Grbl 0.9**
 
 - [RAMPS and Sanguinololu](https://github.com/CarlosGS/grblForCyclone)
