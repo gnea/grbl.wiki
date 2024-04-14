@@ -64,6 +64,8 @@ _Last updated: 2018-03-04_
 1. Select the port of your Uno from the **Tools > Port** menu.
 1. Select **Sketch > Upload** from the Arduino IDE menus.
 
+_NOTE: If you are still unable to upload the library, try unzipping the library and dragging out the "grbl" folder to your main downloads, then upload that folder as the library. To upload libraries to the Arduino IDE, they must be in the root folder, thus dragging it out makes sure all the library files are in the root folder.
+
 ## Advanced usage
 
 Most users are just fine with Grbl's default build, but you can customize Grbl by editing the `config.h` file.
