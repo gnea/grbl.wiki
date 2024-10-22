@@ -19,12 +19,28 @@ When have started to feel comfortable with G-code/CNC and you're ready to run a 
 
 ## How to Stream G-Code Programs to Grbl
 
-### Focus - PC Based CNC Control System -  [https://www.sourcerabbit.com](https://www.sourcerabbit.com/Shop/pr-i-91-t-focus-cnc-control-software.htm) [Win, Mac, Linux]
-![screenshot_heightmap_original](https://cdn.sourcerabbit.com/Data/FluidNCWiki/Focus.png)
+### Focus - [https://www.sourcerabbit.com](https://www.sourcerabbit.com/Shop/pr-i-91-t-focus-cnc-control-software.htm) [Win, Mac, Linux]
+![Focus Screenshot](https://cdn.sourcerabbit.com/Data/FluidNCWiki/Focus.png)
 
-CNC control software for **3 & 4-Axis** CNC Mills, Routers, Lasers and Plasma Cutters running with the GRBL Firmware. It features a highly optimized and asynchronous (event-driven) UI and USB-to-Serial communication and can be also used on computers with small amounts of RAM and CPU.
+Focus is not another GCode Sender, it is an **autonomous PC based control system** for CNC machine tools running with the GRBL firmware.<br>
+Our primary goal, building Focus, is to increase productivity by simplifying the operation of a CNC machine tool. The modern, bug free, non-blocking and user friendly UI of Focus, reduces setup time and minimizes errors during operation.
 
+Focus is **cross platform**, compatible with all GRBL boards on the market and with the purchase of each license you obtain free access to all its subsequent versions.
 
+**Features:**
+- Fast and intuitive interface
+- Touch Screen Compatible
+- Ultra Fast GCode Loader and Sender (**Can load 5million lines of gcode in 1sec**)
+- Support for Raspberry Pi and other Single Board Computers
+- UI Themes (Dark and Bright)
+- GCode Visualizer
+- Canned Cycles (G81, G73, G83)
+- Easy Operations
+   - Touch Plate
+   - Hole Center Detector
+   - Face Milling
+   - Point Cloud Generator (3D Scanner)
+- Technical Support
 
 -------
 
