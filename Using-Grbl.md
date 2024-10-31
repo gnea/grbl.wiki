@@ -81,6 +81,8 @@ An advanced fully featured g-code sender for GRBL. bCNC is a cross platform prog
     - moving, rotating, mirroring the g-code
 - web pendant to be used via smart phones
 
+------
+
 ### [Universal G-code Sender (UGS)](https://github.com/winder/Universal-G-Code-Sender) [Java Cross-Platform]
 ![UGS main window](https://github.com/winder/Universal-G-Code-Sender/raw/master/pictures/2.0_platform_ugs_platform.png)
 
@@ -94,16 +96,6 @@ Version 2.0 of UGS is required for full GRBL v1.1 compatibility.
 ![Easel Screenshot](http://cl.ly/image/0m3Q0w0u0c1F/Screen%20Shot%202014-10-07%20at%205.22.00%20PM.png)
 
 Easel is a web based project developed by Inventables specifically for use with X-Carve, Carvey + Grbl. It is an all-in-one package for design (including SVG imports), toolpath generation, and machine control. It also has an app store where 3rd party developers can make apps that can import into Easel.  Documentation for how to make an app is here (https://discuss.inventables.com/c/easel/app-development).  In addition to 2D design tools, Easel lets you preview your toolpaths in 3D before sending them to your machine. You can also import G-Code into Easel and use it as a sender.  Easel is in constant development by the Inventables team. You can request features or report issues through the feedback button in the app or on the Inventables forum www.inventables.com/forum.
-
-----------
-
-### [GRBLweb](http://andrewhodel.github.io/grblweb/) [Web Browser]
-
-![GRBLweb ui](http://andrewhodel.github.io/grblweb/grblweb_ui_small.png)
-
-GRBLweb is a web based GCODE sender and controller for GRBL. Multiple serial devices can be connected to control multiple machines.
-
-There is also a pre-built Raspberry Pi image based on Raspbian running GRBLweb available [here](http://andrewhodel.github.io/grblweb/).
 
 ----------
 
