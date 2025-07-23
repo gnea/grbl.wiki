@@ -1,6 +1,6 @@
 _This wiki page is intended to provide various instructions on how to use Grbl. Please feel free to contribute and help keep this page up-to-date!_
 
-## Getting Started (For New Users.)
+## Getting Started (For New Users)
 After flashing Grbl to your Arduino, connecting to Grbl is pretty simple. You can use the Arduino IDE itself to connect to Grbl. Experiment or play with it, just to see if you like it. Other serial port programs, such as CoolTerm or PuTTY, work great too. The instructions are pretty much the same. 
 
 * Open up the Arduino IDE and make sure your Arduino with Grbl is connected to your USB port.
@@ -15,39 +15,21 @@ From here, you can simply start sending Grbl some G-code commands, and it'll per
 
 When have started to feel comfortable with G-code/CNC and you're ready to run a whole G-code program, we recommend that you use one of the many great GUIs that users have written to stream your G-code programs to Grbl and to fully harness all of Grbl's capabilities.
 
-**NOTE:** Check out ShapeOko's [Wiki](https://web.archive.org/web/20211129061035/https://wiki.shapeoko.com/index.php/Communication_/_Control). It has the most up-to-date and comprehensive list of Grbl GUIs.
+## Grbl G-Code Sending Programs
 
-## How to Stream G-Code Programs to Grbl
+### [Universal G-code Sender (UGS)](https://github.com/winder/Universal-G-Code-Sender) [Java Cross-Platform]
+![UGS main window](https://github.com/winder/Universal-G-Code-Sender/raw/master/pictures/2.0_platform_ugs_platform.png)
 
-### Focus - [https://www.sourcerabbit.com](https://www.sourcerabbit.com/Shop/pr-i-91-t-focus-cnc-control-software.htm) [Win, Mac, Linux]
-![Focus Screenshot](https://cdn.sourcerabbit.com/Data/FluidNCWiki/Focus.png)
+A full-featured GUI, developed by @winder, that streams, visualizes G-code, and has complete control and feedback functionality for Grbl's higher level features. It's written in Java, which means it can be run on any Java-capable machine including the Raspberry Pi! The Grbl group works closely with this project and highly recommend using this GUI. If you find any issues or would like to request more GUI features, @winder has done a wonderful job in completing many of the requests.
 
-Focus is not another GCode Sender, it is an **autonomous PC based control system** for CNC machine tools running with the GRBL firmware.<br>
-Our primary goal, building Focus, is to increase productivity by simplifying the operation of a CNC machine tool. The modern, bug free, non-blocking and user friendly UI of Focus, reduces setup time and minimizes errors during operation.
-
-Focus is **cross platform**, compatible with all GRBL boards on the market and with the purchase of each license you obtain free access to all its subsequent versions.
-
-**Features:**
-- Fast and intuitive interface
-- Touch Screen Compatible
-- Ultra Fast GCode Loader and Sender (**Can load 5million lines of gcode in 1sec**)
-- Support for Raspberry Pi and other Single Board Computers
-- UI Themes (Dark and Bright)
-- GCode Visualizer
-- Canned Cycles (G81, G73, G83)
-- Easy Operations
-   - Touch Plate
-   - Hole Center Detector
-   - Face Milling
-   - Point Cloud Generator (3D Scanner)
-- Technical Support
+Version 2.0 of UGS is required for full Grbl v1.1 compatibility.
 
 -------
 
-### [bCNC] (https://github.com/vlachoudis/bCNC)
+### [bCNC](https://github.com/vlachoudis/bCNC) [Win, Mac, Linux]
 ![bCNC Screenshot](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
 
-An advanced fully featured g-code sender for GRBL. bCNC is a cross platform program (Windows, Linux, Mac) written in python with minimal external dependencies. The sender is robust and fast able to work nicely with old or slow hardware like [Rasperry PI](http://www.openbuilds.com/threads/bcnc-and-the-raspberry-pi.3038/) (As it was validated by the GRBL mainter on heavy testing).
+An advanced fully featured g-code sender for Grbl. bCNC is a cross platform program (Windows, Linux, Mac) written in python with minimal external dependencies. The sender is robust and fast able to work nicely with old or slow hardware like [Raspberry Pi](http://www.openbuilds.com/threads/bcnc-and-the-raspberry-pi.3038/) (As it was validated by the Grbl maintainer on heavy testing).
 
 **Features:**
 - simple and intuitive interface for small screens
@@ -73,7 +55,6 @@ An advanced fully featured g-code sender for GRBL. bCNC is a cross platform prog
     - simple spur gear generator
     - spirograph generator
     - surface flatten
-    - ...
 - G-Code editor and display
     - graphical display of the g-code, and workspace
     - graphically moving and editing g-code
@@ -81,39 +62,88 @@ An advanced fully featured g-code sender for GRBL. bCNC is a cross platform prog
     - moving, rotating, mirroring the g-code
 - web pendant to be used via smart phones
 
-------
+-------
 
-### [Universal G-code Sender (UGS)](https://github.com/winder/Universal-G-Code-Sender) [Java Cross-Platform]
-![UGS main window](https://github.com/winder/Universal-G-Code-Sender/raw/master/pictures/2.0_platform_ugs_platform.png)
-
-A full-featured GUI, developed by @wwinder, that streams, visualizes G-code, and has complete control and feedback functionality for Grbl's higher level features. It's written in Java, which means it can be run on any Java-capable machine including the RaspberryPi! The Grbl group works closely with this project and highly recommend using this GUI. If you find any issues or would like to request more GUI features, @wwinder has done a wonderful job in completing many of the requests.
-
-Version 2.0 of UGS is required for full GRBL v1.1 compatibility.
-
---------
-### [Easel](http://app.easel.com) [Browser-based CAD + CAM + Grbl controller]
-
-![Easel Screenshot](http://cl.ly/image/0m3Q0w0u0c1F/Screen%20Shot%202014-10-07%20at%205.22.00%20PM.png)
-
-Easel is a web based project developed by Inventables specifically for use with X-Carve, Carvey + Grbl. It is an all-in-one package for design (including SVG imports), toolpath generation, and machine control. It also has an app store where 3rd party developers can make apps that can import into Easel.  Documentation for how to make an app is here (https://discuss.inventables.com/c/easel/app-development).  In addition to 2D design tools, Easel lets you preview your toolpaths in 3D before sending them to your machine. You can also import G-Code into Easel and use it as a sender.  Easel is in constant development by the Inventables team. You can request features or report issues through the feedback button in the app or on the Inventables forum www.inventables.com/forum.
-
-----------
-
-### [Candle](https://github.com/Denvi/Candle) [Windows/Linux]
+### [Candle](https://github.com/Denvi/Candle) [Windows, Linux]
 ![screenshot_heightmap_original](https://cloud.githubusercontent.com/assets/5119037/9604203/7e979a52-50cf-11e5-8b10-23e54977a782.png)
 
-GUI application for GRBL-based CNC-machines with G-Code visualizer.
+GUI application for Grbl-based CNC machines with G-Code visualizer.
 
 Supported functions:
-* Controlling GRBL-based cnc-machine via console commands, buttons on form, numpad.
-* Monitoring cnc-machine state.
-* Loading, editing, saving and sending of G-code files to cnc-machine.
+* Controlling Grbl-based CNC machine via console commands, buttons on form, numpad.
+* Monitoring CNC machine state.
+* Loading, editing, saving and sending of G-code files to CNC machine.
 * Visualizing G-code files.
 * Autoleveling Z-axis for PCB milling.
 
------------
+-------
 
-### Python Streaming Scripts _(Officially Supported by Grbl)_ [Cross-Platform]
+### [gSender](https://sienci.com/gsender/) [Win, Mac, Linux, Pi]
+![gSender Screenshot](https://github.com/Sienci-Labs/gsender/blob/master/examples/gsender-newu.jpg)
+
+gSender is a feature-packed CNC interface software designed to be clean and easy to learn while retaining a depth of capabilities for advanced users. Its development was begun in 2019 out of a passion for hobby CNC machines: **an interface reimagined to suit the needs of the at-home CNC user**.
+
+**Features:**
+- **Designed to be generic** so any standard [grbl](https://github.com/gnea/grbl/releases) or [grblHAL](https://github.com/grblHAL/core) CNC will work
+- **Expands its UI to the needs of your CNC** by recognizing what features it's capable of
+- **Works on as wide a range in computing systems as possible** (low-end PC to RasPi, leveraging [Electron](https://www.electronjs.org/))
+- Smart machine connection
+- Supports **4th and rotary axes**, even on vanilla grbl devices by hijacking Y-axis movements
+- All-directional jogging with **XY diagonals, jog presets, and incremental/continuous single-button handling**
+- 3D toolpath visualization (no machine connection required)
+- Probing in any direction **plus safe continuity detection** ensures no broken cutting tools
+- **Built-in gadgets** for stock flattening, stock rounding, XY squaring, axis movement tuning, firmware flashing, and more
+- Responsive screen design and workspace customizations including **light and dark themes**
+- Fully exposed **keyboard shortcuts** for external keyboard/keypad control
+- **Gamepad support** built-in for a variety of controllers
+- Safe height movements - accommodates machines with or without endstops
+- Homing cycle and quick-movement locations available for machines with homing hardware
+- Full spindle/laser support via manual control widgets, active alerting, and live overrides
+- Full mist/flood coolant support via manual control widgets and active alerting
+- **Macros buttons** (rearrangeable) with enhanced macro variables and individually assignable keyboard shortcuts
+- Built-in wizards to handle **tool changing even on vanilla grbl CNCs**
+- **Start-from-line** functionality to resume jobs part-way through in case of failure of abort
+- **Job outlining** to see the rough bounds of your file before cutting
+- Customizable **g-code injection events**
+- Tooltips for data entry points
+- Alarm warning explanations to better contextualize CNC errors
+- Sleep management to **keep PC awake during g-code sending**
+
+-------
+
+### [Focus](https://www.sourcerabbit.com/Shop/pr-i-91-t-focus-cnc-control-software.htm) [Win, Mac, Linux]
+![Focus Screenshot](https://cdn.sourcerabbit.com/Data/FluidNCWiki/Focus.png)
+
+Focus is not another G-Code Sender, it is an **autonomous PC based control system** for CNC machine tools running with the Grbl firmware.<br>
+Our primary goal, building Focus, is to increase productivity by simplifying the operation of a CNC machine tool. The modern, bug free, non-blocking and user friendly UI of Focus, reduces setup time and minimizes errors during operation.
+
+Focus is **cross platform**, compatible with all Grbl boards on the market and with the purchase of each license you obtain free access to all its subsequent versions.
+
+**Features:**
+- Fast and intuitive interface
+- Touch Screen Compatible
+- Ultra Fast G-Code Loader and Sender (**Can load 5million lines of g-code in 1sec**)
+- Support for Raspberry Pi and other Single Board Computers
+- UI Themes (Dark and Bright)
+- G-Code Visualizer
+- Canned Cycles (G81, G73, G83)
+- Easy Operations
+   - Touch Plate
+   - Hole Center Detector
+   - Face Milling
+   - Point Cloud Generator (3D Scanner)
+- Technical Support
+
+-------
+
+### [Easel](https://easel.com/) [Browser-based CAD/CAM/Control]
+![Easel Screenshot](http://cl.ly/image/0m3Q0w0u0c1F/Screen%20Shot%202014-10-07%20at%205.22.00%20PM.png)
+
+Easel is a web based project developed by Inventables specifically for use with X-Carve, Carvey + Grbl. It is an all-in-one package for design (including SVG imports), toolpath generation, and machine control. It also has an app store where 3rd party developers can make apps that can import into Easel.  Documentation for how to make an app is here (https://forum.easel.com/c/easel/app-development/).  In addition to 2D design tools, Easel lets you preview your toolpaths in 3D before sending them to your machine. You can also import G-Code into Easel and use it as a sender.  Easel is in constant development by the Inventables team. You can request features or report issues through the feedback button in the app or on the [Easel Community Forum](https://forum.easel.com/).
+
+-------
+
+### Python Streaming Scripts _(Officially Supported)_ [Cross-Platform]
 
 __NOTE: If you are having difficulties with streaming to Grbl, we will ask you to use this Python streaming script to eliminate the GUI you are using as the source of the issue. Before posting to the issues thread, please use this script to run your G-code program.__
 
@@ -126,13 +156,13 @@ Included with the source code and officially supported by Grbl, two Python strea
 `s = serial.Serial('/dev/tty.usbmodem1811',9600)`  
 
 * In place of **/dev/tty.usbmodem1811**(Mac), you should put the serial port device name of your Arduino. This will be different for each machine and OS. For example, on a Linux system this would look like **/dev/ttyACM0**. Or on a Windows machine, this may look like **COM3**. 
-* The script looks for and reads gcode from a file named **grbl.gcode**, you should create this file and put the gcode you want to execute in it. Or simply change this name in the script to your needs.
+* The script looks for and reads g-code from a file named **grbl.gcode**, you should create this file and put the g-code you want to execute in it. Or simply change this name in the script to your needs.
 * Open a terminal/command window and change directories to the location of the Python script and execute the Python script with the following command:  
 
-`./simple_stream.py`  (Mac/Linux)
+`./simple_stream.py`  (Mac, Linux)
 `python simple_stream.py` (Windows)
 
-* You should now see the gcode being streamed to grbl along with 'ok' messages and your machine should begin moving.
+* You should now see the g-code being streamed to grbl along with 'ok' messages and your machine should begin moving.
 
 The other, more advanced streaming script **stream.py** has command line arguments and does not require modifying the script itself, unlike **simple_stream.py**. The main difference is that **stream.py** uses a character counting scheme to ensure that Grbl's serial read buffer is full, which effectively creates another buffer layer on top of Grbl's internal motion queue. This allows for Grbl to access and parse the next G-code block immediately from the serial read buffer, rather than wait for the 'ok' send and response in the **simple_stream.py** script. This is very useful for motions, like curves, that have very rapid, short line segments in succession that may cause buffer starvation, which can lead to strange motion hiccups. In other words, it ensures a smoother motion. Use this script, if you are not afraid of command line or are experiencing weird motions.
 
@@ -140,11 +170,10 @@ The other, more advanced streaming script **stream.py** has command line argumen
 
 ### Other GUIs
 
-#### grblUI
-A simple graphical user interface: https://github.com/jgeisler0303/grblUI. Programmed in Java, using rxtx for serial communication. Should theoretically run on Linux, Mac and Windows alike. Apparently some problems on Mac. Any feedback, tips and tricks appreciated (Issues or Wiki in grblUI). Check out the ready to use jar in the Downloads.
+**NOTE:** Though now outdated, ShapeOko's [Wiki](https://web.archive.org/web/20211129061035/https://wiki.shapeoko.com/index.php/Communication_/_Control) also featured a list of Grbl GUIs for reference.
 
-#### grblgui
-A graphical G-Code Streamer: https://github.com/cody82/grblgui. Programmed in Java, using rxtx for serial communication and OpenGL 2.0 for rendering.
+#### [grblgui](https://github.com/cody82/grblgui)
+A graphical G-Code Streamer programmed in Java, using rxtx for serial communication and OpenGL 2.0 for rendering.
 
 Notable features:
 * It displays the job duration and remaining time to complete in minutes.
@@ -155,16 +184,13 @@ Notable features:
 In development:
 * Simulate the milling process and display the resulting model.
 
+#### [CNCinfusion](https://github.com/nm156/CNCInfusion) [Windows]
+Currently under development in C#
 
-#### CNCinfusion [Windows]
-Currently under development in C#   https://github.com/nm156/CNCInfusion
+#### [LaserGRBL](http://lasergrbl.com) [Windows]
+![LaserGRBL_preview](https://cloud.githubusercontent.com/assets/8782035/21350108/ed218200-c6b5-11e6-9712-21de7bf7a1ea.jpg)
 
-#### Gcode Sender [Windows] 
-https://github.com/downloads/OttoHermansson/GcodeSender/gcodesender.exe
-http://www.contraptor.org/forum/t-287260/gcode-sender-program
-
-#### LaserGRBL [Windows]
-Laser optimized GUI for Grbl http://lasergrbl.com
+Laser optimized GUI for Grbl
 - Simple & Minimal Interface designed for Grbl v1.1
 - jpg,bmp,png Image import (Image Vectorization, Grayscale Lines, Dithering 1bit)
 - 2D Graphic preview for engraving/cutting (with grayscale mapping)
@@ -176,60 +202,52 @@ Laser optimized GUI for Grbl http://lasergrbl.com
 - Job time preview and realtime projection
 - Jogging (for any Grbl version)
 - Feed overrides (for Grbl > v1.1) with easy-to-use interface
-- Multilangual: english, italian, german, french, spanish, danish and brazilian
-
-![LaserGRBL_preview](https://cloud.githubusercontent.com/assets/8782035/21350108/ed218200-c6b5-11e6-9712-21de7bf7a1ea.jpg)
-
-[<img src="https://cloud.githubusercontent.com/assets/8782035/23578353/fba95768-00d4-11e7-9357-99c00a30631d.jpg">](https://www.youtube.com/watch?v=Uk2fGoNL3Yk&list=PLABqghG_gwj1-62OBAymMF9-KBXPyrW0P&index=1)
+- Multilingual: English, Italian, German, French, Spanish, Danish and Brazilian
 
 #### Image2GCode [Windows]
-**image2gcode** is a free open source program for Windows designed to generate G-code from raster images for laser and nichrome burners.
+**image2gcode** is a free open source program for Windows designed to generate G-code from raster images for laser and nichrome burners. The original project stagnated so here are some, new links:
+- <https://github.com/villamany/3dpBurner-Image2Gcode>
+- <https://github.com/Uthayne/3dpBurner-Image2Gcode>
+- <https://pypi.org/project/image2gcode/>
 
-<https://www.image2gcode.ru>
+#### [GRBL-Plotter](https://github.com/svenhb/GRBL-Plotter) [Windows]
+![Grbl-Plotter GUI](https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/GRBLPlotter_GUI.png)
 
-![image2gcode v3.x](https://www.image2gcode.ru/images/image2gcode.png)
-
-#### GRBL-Plotter [Windows]
-https://github.com/svenhb/GRBL-Plotter  
 * Check videos on YouTube ['GRBL-Plotter'](https://www.youtube.com/results?search_query=grbl-plotter)  
-* Supporting GRBL 1.1 (and 0.9 also)  
-* Import/creation and conversion into GCode 
+* Supporting Grbl 1.1 (and 0.9 also)  
+* Import/creation and conversion into G-Code 
   - from SVG and DXF Graphics
   - from [Images](https://github.com/svenhb/GRBL-Plotter/wiki/Image-import)  
   - from Eagle Drill file
   - from Text (into Hershey Font)
   - conversion of the Z-Dimension into Z-axis (router) or Spindle on/off (laser) or Spindle-Speed (RC-Servo PWM) 
 * Export / import machine specific settings (Joystick, Buttons)
-* Controlling a 2nd GRBL-Hardware
+* Controlling a 2nd Grbl-Hardware
 * Tool exchange [Video](https://youtu.be/GGtdwYdZWi8)  
 * User defined Buttons
 * Joystick like control
 * GamePad support
-    
-Screenshot of Main GUI  
-![GRBL-Plotter GUI](https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/GRBLPlotter_GUI.png) 
    
-#### [Grbl Overseer](https://gitlab.com/Pilatomic/grbl-overseer) [Multiplatform Desktop + Android]
+#### [Grbl Overseer](https://gitlab.com/Pilatomic/grbl-overseer) [Desktop, Android]
+![Grbl Overseer screenshot](https://gitlab.com/Pilatomic/grbl-overseer/raw/master/doc/screenshot_jobs_panel.png)
+
 Touch-friendly user interface with multiple jobs scheduling 
 * Simple, easy to use, touch-friendly user interface
 * 3D view of jobs and current tool position
 * Schedule multiple jobs, each has its specified origin
 * Automatically executes a simulation run before production, and compiles all errors
 * Adaptative jog controls (the longer you press, the faster it goes)
-* Smart serial console, GRBL message / responses are grouped with the corresponding command
-* Smart top bar, always showing the current GRBL status. Background color changes with status to allow easy state reading even far from the device
-* Built-in editor for GRBL configuration
-* Multiplatform (tested on Windows, Linux and Android)
+* Smart serial console, Grbl message / responses are grouped with the corresponding command
+* Smart top bar, always showing the current Grbl status. Background color changes with status to allow easy state reading even far from the device
+* Built-in editor for Grbl configuration
+* Multi-platform (tested on Windows, Linux and Android)
 * Support USB / serial interface on > Android 3.1 devices with USB API
 * Support Grbl >= v1.1
 
-Screenshot : 
+Development is still ongoing, please report any issue you encounter
 
-![Grbl Overseer screenshot](https://gitlab.com/Pilatomic/grbl-overseer/raw/master/doc/screenshot_jobs_panel.png)
-
-Developement is still ongoing, please report any issue you encounter
-
-#### [Grbl Controller](https://play.google.com/store/apps/details?id=in.co.gorest.grblcontroller) [Android Mobile Application]
+#### [Grbl Controller](https://play.google.com/store/apps/details?id=in.co.gorest.grblcontroller) [Android]
+![Axis Control](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/screenshots/resized/Screenshot_20171001-090425.png) ![File Streaming](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/screenshots/resized/Screenshot_20171001-090518.png)
 
 Compact user interface even for small screen mobile
 
@@ -241,35 +259,21 @@ Compact user interface even for small screen mobile
 * Auto adjusts Z-Axis on work surface using G38.3 probing.
 * Highly Configurable 4 Custom Buttons.
 
-![Axis Control](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/screenshots/resized/Screenshot_20171001-090425.png) ![File Streaming](https://raw.githubusercontent.com/zeevy/grblcontroller/master/doc/screenshots/resized/Screenshot_20171001-090518.png)
+[github](https://github.com/zeevy/grblcontroller)
 
-#### [github](https://github.com/zeevy/grblcontroller)
--------
-
-## Serial Emulators:
-
-Other than CoolTerm or PuTTY, Linux and Mac systems have a great lightweight serial emulator called `screen` that's either built in or easily installable (apt-get install screen) through the terminal interface.
-
-If your device is connected on /dev/ttyACM0 (for Mac, /dev/tty.usbxxxx), type `screen /dev/ttyACM0 115200` to connect to the device at 115200 baud. There you'll be connected to Grbl. To exit
-
-To get out of the screen interface, simply press `Ctrl-a` followed by a `k`. 
-
-***
-
-# Diba controller [windows]
+#### [Diba controller](https://www.mediafire.com/file/ok7nc1t8em983b3/Diba+controller+2.5.01.rar) [Windows]
 ![screenshot](http://s8.picofile.com/file/8299838934/Diba_screen.png)
 
-GUI application for GRBL 0.9J with 2D G-Code visualizer.
-Contact us : diba.team2017@gmail.com
-download : [Diba controller 2.5.01](https://www.mediafire.com/file/ok7nc1t8em983b3/Diba+controller+2.5.01.rar)
+GUI application for Grbl 0.9J with 2D G-Code visualizer.
 
-# Zen Toolworks Controller (Zen CNC) (Under heavy development) 
+Contact us : diba.team2017@gmail.com
+
+#### Zen Toolworks Controller [Windows]
+![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_01.jpg)
 
 Contact Us: info@zencnc.com
 
-![](https://github.com/zentoolworks/zencnc/blob/master/doc/images/zencnc_01.jpg)
-
-This application is currently only available on Windows Platform, (Windows 7 and 10 Tested)
+This application is currently under heavy development and only available on Windows Platform, (Windows 7 and 10 Tested)
 
 The GUI provide very basic functions, such as Digital Read Out, Position Set To and Move To. X, Y and Z Jogging, Zero and Homing. Easy Grbl Parameter Editing.
 
@@ -281,11 +285,9 @@ Zen Toolworks also developed a Grbl Test Board, which can be used combined with 
 
 [ZenCNC Wiki Page](https://github.com/zentoolworks/zencnc/wiki)
 
-***
+#### [Grbl4P](https://github.com/TPMoyer/Grbl4P)
 
-# Grbl4P: gui implemented in Processing 3
-
-![Grbl4P screen shot](https://github.com/TPMoyer/Grbl4P/blob/master/Grbl4P_0.5.png) 
+![Grbl4P screen shot](https://github.com/TPMoyer/Grbl4P/blob/master/Grbl4P_Panel.png) 
 
 Front end gui panel interface to grbl, within the Processing 3 framework.  
 Supports g-code file streaming and mouse/keyboard interaction.  
@@ -294,8 +296,12 @@ Written to enable easy extensions for Java and/or Scala development of tightly c
 
 All code provided is java, using only the Processing 3 included IDE. All GUI controls are from the Processing G4P Library, and were created with the G4P GUI Builder tool.
 
-#### [github](https://github.com/TPMoyer/Grbl4P)
+-------
 
- ***
+### Serial Emulators:
 
+Other than CoolTerm or PuTTY, Linux and Mac systems have a great lightweight serial emulator called `screen` that's either built in or easily installable (apt-get install screen) through the terminal interface.
 
+If your device is connected on /dev/ttyACM0 (for Mac, /dev/tty.usbxxxx), type `screen /dev/ttyACM0 115200` to connect to the device at 115200 baud. There you'll be connected to Grbl. To exit
+
+To get out of the screen interface, simply press `Ctrl-a` followed by a `k`. 
