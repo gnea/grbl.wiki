@@ -9,9 +9,11 @@ _**NOTE: Before starting, delete prior Grbl library installations. Otherwise, yo
 ## If you are using Arduino IDE 1.x
 
 1. Download the Grbl source code.
-   * Click on the ```<>Code``` Tab
-   * Click the ![clonedownload](https://user-images.githubusercontent.com/1461231/34397688-3c20e426-eb46-11e7-8654-a7732f0f093c.png) button on the Grbl home page.
-   * Click the ```Download ZIP```
+   * Click on the ```<>Code``` Tab near the top left hand corner of this page.
+   * Click the ![clonedownload](https://user-images.githubusercontent.com/1461231/34397688-3c20e426-eb46-11e7-8654-a7732f0f093c.png) button on the Grbl home page.<br />
+     A menu will open.
+   * Select "**Download ZIP**" from the menu.<br />
+     A file download will start in your web browser.
    * Unzip the download and you'll have a folder called ```grbl-XXX```, where `XXX` is the release version. 
 2. Launch the Arduino IDE
    * Make sure you are using the most recent version of the Arduino IDE!
@@ -37,9 +39,12 @@ _Last updated: 2018-03-04_
 
 ## If you are using Arduino IDE 2.x
 
-1. Click on the **<> Code** tab.
-1. Click the ![clonedownload](https://user-images.githubusercontent.com/1461231/34397688-3c20e426-eb46-11e7-8654-a7732f0f093c.png) button on the Grbl home page.
-1. Select "**Download ZIP**" from the menu.
+1. Click on the **<> Code** tab near the top left hand corner of this page.<br />
+   You will be taken to the home page of the Grbl GitHub repository.
+1. Click the ![clonedownload](https://user-images.githubusercontent.com/1461231/34397688-3c20e426-eb46-11e7-8654-a7732f0f093c.png) button on the Grbl home page.<br />
+   A menu will open.
+1. Select "**Download ZIP**" from the menu.<br />
+   A file download will start in your web browser.
 1. Wait for the download to finish.
 1. Unzip the downloaded `grbl-master.zip` file.
 1. Copy the `grbl` subfolder of the unzipped folder to the `libraries` subfolder of your Arduino sketchbook folder. <br />
