@@ -46,6 +46,7 @@ The `x` of `$x=val` indicates a particular setting, while `val` is the setting v
 | $10=1        | [Status report, mask](#10---status-report-mask)                     |
 | $11=0.010    | [Junction deviation, mm](#11---junction-deviation-mm)               |
 | $12=0.002    | [Arc tolerance, mm](#12--arc-tolerance-mm)                          |
+| $13=0        | [Report inches, boolean](#13---report-inches-boolean)               |
 | $20=0        | [Soft limits, boolean](#20---soft-limits-boolean)                   |
 | $21=0        | [Hard limits, boolean](#21---hard-limits-boolean)                   |
 | $22=1        | [Homing cycle, boolean](#22---homing-cycle-boolean)                 |
@@ -167,6 +168,9 @@ Grbl renders G2/G3 circles, arcs, and helices by subdividing them into teeny tin
 
 For the curious, arc tolerance is defined as the maximum perpendicular distance from a line segment with its end points lying on the arc, aka a chord. With some basic geometry, we solve for the length of the line segments to trace the arc that satisfies this setting. Modeling arcs in this way is great, because the arc line segments automatically adjust and scale with length to ensure optimum arc tracing performance, while never losing accuracy.
 
+#### $13 - Report inches, boolean
+
+Grbl has a real-time positioning reporting feature to provide a user feedback on where the machine is exactly at that time, as well as, parameters for coordinate offsets and probing. By default, it is set to report in mm, but by sending a `$13=1` command, you send this boolean flag to true and these reporting features will now report in inches. `$13=0` to set back to mm.
 
 #### $20 - Soft limits, boolean
 
