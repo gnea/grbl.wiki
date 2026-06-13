@@ -211,7 +211,7 @@ Laser optimized GUI for Grbl
 - <https://pypi.org/project/image2gcode/>
 
 #### [GRBL-Plotter](https://github.com/svenhb/GRBL-Plotter) [Windows]
-<img width="1353" height="749" alt="image" src="https://github.com/user-attachments/assets/22e81a4e-481a-4d9b-96e0-c32ce70e5a38" />
+![Grbl-Plotter GUI](https://raw.githubusercontent.com/svenhb/GRBL-Plotter/master/doc/GRBL-Plotter_GUI_1802.png)
 
 * Check videos on YouTube ['GRBL-Plotter'](https://www.youtube.com/results?search_query=grbl-plotter)  
 * Supporting Grbl 1.1 (and 0.9 also)  
