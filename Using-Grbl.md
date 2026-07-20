@@ -26,6 +26,35 @@ Version 2.0 of UGS is required for full Grbl v1.1 compatibility.
 
 -------
 
+### [Focus CNC Control Software](https://www.sourcerabbit.com/Shop/pr-i-91-t-focus-cnc-control-software.htm) [Win, Mac, Linux, Raspberry Pi OS]
+
+![Focus CNC Control Software Screenshot](https://cdn.sourcerabbit.com/Data/FluidNCWiki/Focus.png)
+
+Focus is a **PC-based CNC control software** for GRBL-compatible CNC machines, designed for mills, routers, lasers, and plasma cutters running on GRBL control boards. It supports 2 to 6-axis CNC workflows and can connect to compatible controllers over USB, WiFi, or Ethernet.
+
+Unlike a simple G-code sender, Focus is built as a complete CNC control workflow. It helps operators connect to the machine, load and preview G-code files, jog axes, set work coordinates, monitor machine status, and run CNC jobs from one clean desktop interface.
+
+Focus features a highly optimized asynchronous, event-driven UI that remains responsive during CNC operation and runs smoothly even on low-spec systems with limited RAM and CPU. It is compatible with GRBL v1.1 for Arduino, Rabbit GRBL, FluidNC, GRBL_ESP32, grblHAL, and various GRBL releases for AVR and ARM microcontrollers.
+
+Focus is also the recommended SourceRabbit control software for Rabbit Board 4-Axis. Together with Rabbit GRBL firmware, it creates a complete SourceRabbit workflow from PC-based CNC control to reliable STEP/DIR motion output.
+
+**Features:**
+- PC-based CNC control software for GRBL-compatible machines
+- Supports 2 to 6-axis CNC workflows
+- Suitable for mills, routers, lasers, and plasma cutters
+- USB, WiFi, and Ethernet controller connectivity
+- Fast and intuitive CNC control interface
+- Highly optimized asynchronous, event-driven UI
+- Runs smoothly on low-spec systems
+- Touch screen compatible
+- G-code loading, previewing, sending, and job control
+- Axis jogging, work coordinate setup, and machine status monitoring
+- Remote jog control support
+- Compatible with GRBL v1.1, Rabbit GRBL, FluidNC, GRBL_ESP32, grblHAL, and other GRBL-compatible controllers
+- Recommended for Rabbit Board 4-Axis and SourceRabbit CNC workflows
+
+-------
+
 ### [bCNC](https://github.com/vlachoudis/bCNC) [Win, Mac, Linux]
 ![bCNC Screenshot](https://raw.githubusercontent.com/vlachoudis/bCNC/doc/Screenshots/bCNC.png)
 
@@ -108,31 +137,6 @@ gSender is a feature-packed CNC interface software designed to be clean and easy
 - Tooltips for data entry points
 - Alarm warning explanations to better contextualize CNC errors
 - Sleep management to **keep PC awake during g-code sending**
-
--------
-
-### [Focus](https://www.sourcerabbit.com/Shop/pr-i-91-t-focus-cnc-control-software.htm) [Win, Mac, Linux]
-![Focus Screenshot](https://cdn.sourcerabbit.com/Data/FluidNCWiki/Focus.png)
-
-Focus is not another G-Code Sender, it is an **autonomous PC based control system** for CNC machine tools running with the Grbl firmware.<br>
-Our primary goal, building Focus, is to increase productivity by simplifying the operation of a CNC machine tool. The modern, bug free, non-blocking and user friendly UI of Focus, reduces setup time and minimizes errors during operation.
-
-Focus is **cross platform**, compatible with all Grbl boards on the market and with the purchase of each license you obtain free access to all its subsequent versions.
-
-**Features:**
-- Fast and intuitive interface
-- Touch Screen Compatible
-- Ultra Fast G-Code Loader and Sender (**Can load 5million lines of g-code in 1sec**)
-- Support for Raspberry Pi and other Single Board Computers
-- UI Themes (Dark and Bright)
-- G-Code Visualizer
-- Canned Cycles (G81, G73, G83)
-- Easy Operations
-   - Touch Plate
-   - Hole Center Detector
-   - Face Milling
-   - Point Cloud Generator (3D Scanner)
-- Technical Support
 
 -------
 
