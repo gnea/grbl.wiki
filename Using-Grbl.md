@@ -140,6 +140,23 @@ gSender is a feature-packed CNC interface software designed to be clean and easy
 
 -------
 
+### [CNC3D Commander](https://www.cnc3d.com.au/commander) [Windows]
+
+Free G-code sender and machine control program for GRBL-based CNC routers, lasers and plasma cutters, made by CNC3D. Part of the free CNC3D Master Suite, which also includes CNC3D Design Suite for CAD/CAM. Runs on Windows 8.1 to 11 (64-bit).
+
+**Features:**
+- Works with GRBL 1.1 and later, grblHAL, FluidNC, Spark Concepts xPRO V5 and CNC3D Nighthawk controllers
+- Connects over USB or WiFi, with SD card job sync on supported controllers
+- 3D job preview and jogging
+- Probing and height mapping
+- G-code Wizard to scale and rotate jobs before cutting
+- Feed and spindle overrides and macros
+- Guided alarm and error recovery
+- Built-in AI assistant
+- No subscription or licence fees
+
+-------
+
 ### [Easel](https://easel.com/) [Browser-based CAD/CAM/Control]
 ![Easel Screenshot](http://cl.ly/image/0m3Q0w0u0c1F/Screen%20Shot%202014-10-07%20at%205.22.00%20PM.png)
 
