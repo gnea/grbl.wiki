@@ -1,2 +1,0 @@
-https://github.com/gnea/grbl.wiki.git
-<img width="1080" height="2400" alt="8068" src="https://github.com/user-attachments/assets/8fe3aeb0-308f-452a-9093-d56faa609bb9" />
