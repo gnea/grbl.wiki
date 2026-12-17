@@ -1,4 +1,4 @@
-**Attention: This project is discontinued and has not recceived new commits or accepted pull requests since Aug 30, 2019. For alternatives see [µCNC](https://github.com/Paciente8159/uCNC), [grblHAL](https://github.com/grblHAL), [FluidNC](https://github.com/bdring/FluidNC) or [Rabbit GRBL](https://github.com/SourceRabbit/RabbitGRBL)**
+**Attention: This project is no longer actively maintained. For alternatives see [µCNC](https://github.com/Paciente8159/uCNC), [grblHAL](https://github.com/grblHAL), [FluidNC](https://github.com/bdring/FluidNC) or [Rabbit GRBL](https://github.com/SourceRabbit/RabbitGRBL)**
 
 ***
 _Welcome to the Grbl wiki! Please feel free to modify these pages to help keep Grbl up-to-date !_
